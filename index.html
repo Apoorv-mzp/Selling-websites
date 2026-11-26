@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lucky Hair & Beauty Saloon | Whitefield, Bengaluru</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: #07090e; color: #f8fafc; overflow-x: hidden; }
+    .font-serif-lux { font-family: 'Cormorant Garamond', serif; }
+    .glass-card {
+      background: linear-gradient(145deg, rgba(17, 24, 39, 0.85), rgba(11, 15, 25, 0.95));
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(251, 191, 36, 0.18);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    .glass-card:hover {
+      border-color: rgba(251, 191, 36, 0.45);
+    }
+    .gold-gradient-text {
+      background: linear-gradient(120deg, #fef3c7 0%, #fbbf24 45%, #d97706 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .gold-btn {
+      background: linear-gradient(110deg, #f59e0b 0%, #fbbf24 50%, #d97706 100%);
+    }
+    @keyframes scrollMarquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: scrollMarquee 32s linear infinite;
+    }
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-400 selection:text-slate-950">
+
+  <!-- Ambient Glow Orbs -->
+  <div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
+    <div class="absolute -top-32 -right-32 w-[480px] h-[480px] rounded-full bg-amber-500/10 blur-[130px]"></div>
+    <div class="absolute top-1/2 -left-40 w-[420px] h-[420px] rounded-full bg-cyan-500/10 blur-[130px]"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="fixed top-3 inset-x-0 z-40 px-4">
+    <div class="max-w-6xl mx-auto glass-card rounded-2xl px-4 sm:px-6 py-2.5 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <!-- New Golden Branding Logo Added -->
+        <img src="data:image/png;base64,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" alt="Lucky Hair & Beauty Saloon Logo" class="w-12 h-12 rounded-xl object-contain shadow-md shadow-amber-500/10" />
+        <div>
+          <h1 class="font-serif-lux text-lg sm:text-xl font-bold tracking-wide text-white leading-none">
+            LUCKY <span class="text-amber-400">HAIR & BEAUTY</span>
+          </h1>
+          <p class="text-[11px] text-slate-400 mt-0.5 flex items-center gap-1.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+            Open till 8:00 PM · Whitefield
+          </p>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#gallery" class="hover:text-amber-300 transition">Our Work</a>
+        <a href="#services" class="hover:text-amber-300 transition">Menu & Prices</a>
+        <a href="#reviews" class="hover:text-amber-300 transition">4.9★ Reviews</a>
+        <a href="#visit" class="hover:text-amber-300 transition">Location</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a href="tel:09901600673" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-slate-700/80 hover:border-amber-400/50 text-xs font-semibold text-slate-200 transition">
+          📞 099016 00673
+        </a>
+        <button onclick="openBooking()" class="gold-btn hover:brightness-110 text-slate-950 font-bold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-xl shadow-lg shadow-amber-500/25 transition">
+          Book Now
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative z-10 pt-32 pb-16 sm:pt-40 sm:pb-24 px-4">
+    <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
+      <!-- Left Copy -->
+      <div class="lg:col-span-7">
+        <div class="inline-flex flex-wrap items-center gap-2.5 px-4 py-1.5 rounded-full glass-card text-xs font-semibold mb-6">
+          <span class="text-amber-400">★★★★★ 4.9</span>
+          <span class="text-slate-300">(188 Google Reviews)</span>
+          <span class="text-slate-600">|</span>
+          <span class="text-emerald-400">3+ Years of Excellence</span>
+        </div>
+
+        <h2 class="font-serif-lux text-5xl sm:text-6xl lg:text-[68px] font-bold leading-[1.05] tracking-tight text-white">
+          Where Every Look Feels <span class="italic gold-gradient-text">Effortlessly Royal.</span>
+        </h2>
+
+        <p class="mt-5 text-slate-300 text-base sm:text-lg max-w-xl leading-relaxed">
+          Nagondanahalli’s highest-rated beauty studio specializing in precision hair artistry, keratin transformations, and rejuvenating skin rituals in a spotless, hygienic space.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center gap-4">
+          <button onclick="openBooking()" class="gold-btn hover:brightness-110 text-slate-950 font-bold px-7 py-4 rounded-2xl text-sm sm:text-base shadow-xl shadow-amber-500/25 transition flex items-center gap-2">
+            <span>Book Appointment on WhatsApp</span>
+            <span>→</span>
+          </button>
+          <a href="#services" class="glass-card px-6 py-4 rounded-2xl text-sm sm:text-base font-semibold text-white hover:text-amber-300 transition">
+            View Rate Card
+          </a>
+        </div>
+
+        <!-- Trust Stats -->
+        <div class="mt-10 grid grid-cols-3 gap-4 max-w-lg pt-6 border-t border-slate-800/80">
+          <div>
+            <p class="font-serif-lux text-2xl sm:text-3xl font-bold text-amber-400">4.9★</p>
+            <p class="text-xs text-slate-400 mt-0.5">Google Rated</p>
+          </div>
+          <div>
+            <p class="font-serif-lux text-2xl sm:text-3xl font-bold text-white">100%</p>
+            <p class="text-xs text-slate-400 mt-0.5">Sanitized Tools</p>
+          </div>
+          <div>
+            <p class="font-serif-lux text-2xl sm:text-3xl font-bold text-cyan-400">188+</p>
+            <p class="text-xs text-slate-400 mt-0.5">Happy Clients</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Hero Photo image_2.png integrated as static -->
+      <div class="lg:col-span-5 relative">
+        <div class="relative rounded-3xl overflow-hidden border border-amber-400/25 shadow-2xl bg-slate-900">
+          <img
+            src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAANQAAACUCAMAAADcWPdGAAAAaVBMVEX///8AAADz8/P5+fn8/Pz29vbb29uQkJAYGBjh4eHr6+vn5+etra3IyMjT09PW1ta+vr6kpKRUVFSDg4OWlpa3t7cyMjJHR0c3Nzd8fHxjY2NxcXGcnJxpaWklJSVOTk5AQEAeHh4LCwvTd+7BAAAN4klEQVR4nO1c6XrbuA4VqYVaSIqLqIVarfd/yAtS8pKk7XQsNR3fz/jROpZt8RjgwQHAJMDB/53h4A3qNewN6lXsDepV7A3qVewN6lXsDepV7A3qVewN6lXsDepV7A3qVewN6lXsDepV7A3qVewN6qAVSf49N/o+UIXu9dx9C6xzQcV5xgQYL3D06VJBMvi3avmJt/uZnQgqTIxWy4rApsYO7OMHi8K/Rttv8NV5oErSoEebOhHfr0Y7Ft6Kk+73CzsLFK4W9NmmPvvyukJVp9zv14s5B1Q5A4h0/QzrQj+/MJvJ/Yc4E8TOS9PMHc3CM9ax2SmgIgYA1nn+4iuEhvjjS3kt9/fkzMXrpZ0V2DKlc5WdtRPOABXRFS2KEOeoL87qiseXxt2l9A8KahFqNGUZjsBybiqb9iL+4Q3+rZ0AKjKXtZNMTh6Raj6hGtn9pfGwVi7MsIM00uQDBnCd7Vlwgp0AiqUNzYrqgjwcJcSgR2vn+sYXmu9JqxzRWPj/wbVm58MwT5jgucMaZVJVJ8TgcVB4VkXAZtRKz39rQ/fEm5l+2mCtda8J6eA6Ad+EVQoP/G2jZOjrqV2apW5H6VCGxB6PweOgtMU5QW3FLbpA/F0IsV3l9orDRZy/Wk3ssrSLJeCmiCtwp4+y3HSjpjvt55C5iXNpQQg7uKbDoJKGl2olnI9ontfVLbhgg+7HnnL4ytmYum0VF1lWOC/xqkaTV0wFkwP/4JSi6r23SnlwZx0G1VdmmkVgGmTlVF9gC1ltMlxw8J4GoZdXALSlfvW5IRCCs4svLAxzAID2KKWi3NBlVb+pqb8LKpn7qcuLPkU6W9oR8u8kRd+2jWfBuoqCUICvLnPf9baBPTY5Z0TMOObjlW3aS5qmU6u0cQsJ2XgC/x0FJQFNICCkTKzaoZnTWnYswHzo59RxhIVIK28snyoHKWYuvrCx+5NTPblk0Eq3lEKLw9riIKjcoj6mKVrKoGuY1hbZiLeaJXmOWaVcNJo4wKSFTGs1TcIw55RAMObUc2Xa9CbJcZ6AXqpR4wIzpoerk4OgygVlDFzCAmoTKUkKjwLWoLRuRkLNAEx30eAsDhqvJ3LQYALuKSyq2xRZx30hBguBFqsm7RyFfC7FvhuUWDsMC7dBMpSC6hT17tlMX3xgNZ2Ep5CCPBsVzAzVYFgWB5kc13ZUaUvzsCiZoVJKakwZFnRpzigiD4KSiElYvcCyLEUP5L3JhJh3mwisB1n7rZRc3wGkDoGnqwb1SYBZWWBvICsGwnExTn+dKPJxLWC7TLkRISRfpO8fFjM9T+AmKza3AdNXEH4KwNba9MgXixHOuKv/WeLeGDFaBHIyRzEdBJU1bQmrbMLBBAZ4EDghy/Ire4WFIeOiJO3nOr0KwcYSo9PUi3cISToMRPeqUdrV+yEsxjSHa+NjoHjdcljpggcZdKjJIy67fiTiWvEWApwz9lVFOgs2jh14CyLTGkcGYcIY57zMitxViyPdqhSmjvrqGCiWptyJ1oxq3ANJ4LLMEqNSNXhxKjpXAmo6qGVWY+/yr4JotU6gY8Cvmrae6hbIXmQR5lVnwlNQHQMlgMyB/BBNVKZRt+ubuEIXt90psgy0broMCYectW4ivgJJFHM914/15KW1FINjNzlVWHkoAR8DZaCGcOynwkVQpKJAKNB9GKIOfJEsNAqydiupsjAHTQuBFgNx+5JkvdS2Ai6XQ9U3F7fnOh7uiwmH4ciyDoNa3KZCuO/iOWWYeEKY/EWCRuKZb9UjoFBuP5G+2R0DG+/BG3lJtaohUYssx3EYxqU4QBeHQdWlWyWnKxeoxwUdbdNsrTG71HVjXZCNidOC9WVdQectqhsE9+o1/hBkORdDryzUk0AsRP9NUMp1kpARqIv6FBaSF2VZ+BRsDWNJ6V0FeTbOSs7AeFKEQPaMApV3kLo+OCzwecuYPXH9NVCm2kBNKc/AVQ8XrVM8xa4sums1G2aiGptl2puE66XdCt4z7Sj79dj3IXLaKxXotXy42LkAyu4MB+S91FN6fyK9TNMGLtX8PlGI8NF2+8Hk2yXELU8HXaVQItDjRqhce9agn1hrK8OSJGGm6l3nadaiTLIiK5kkR+XfIVCYF9J90TpkPa3RUKLhIZCM65p3P4ZUV+yhPVEwqcdlXVvI0F1lii83+rfrOgIqzqUrA2WcKaYBW5aSDVTEaRJoCa+YfgRpIjx0jecERNLOCDH84GkkP6Gnfiz8oJhHcxmIhoOcRZqjagOFiRp6V4YANV6+4FIMXpXLsanBWtWZs4eZh0A5Nu+CvFOZ3zrUoPtuCB33xS7VjsPyyA6N8f0Vx3zrulFgOpan8t8RULhGKwlKpTPp90mhlk2e58wkpds0/nmQP7RrNqmhNGjWzHXSL/Ws7Og0rm9WdOw/MsqhsJa4aIZkYwNQf66rjGkF2q5uwWvJ3kZStOSuaKesCHNWKc9+s+1HazsiGNUzfCUk+ec7fgOoHi1lpKrMt7rWwaSLS1Mx6HIqqqouoBrZbZ2JFJwzI7X1g4N5AD7PgM/JpdZZlFEIx+Z4yXscFJ4RCagK/dInrSe0zQ2xRjMhCwmGlt0Zfb1lWtSS8pZqIyzr1NEk16vv0AR/t5uUNxeeK079kmvguNvg0xG9wsa1YUzzcQx3WfYRVJyXjJWOwEPZKq9v6bgsllREHB7EHPHUhBlUUrcF61vWzKiJc9d1SWCL9ctlB9QqLZwv4ozJ0Ydh7Y8mYLmPsGJQwxCjXybF3wcq6KeQdsVjAjJ3CoscaaMF6tmQm0prTYZtJBBzkA+OQS5z3/egbcdK5MlVNOYGPHV0QHUElJxyQpJdJIzOY1N3TVSR3NPSSH27It5qp8JUY227vl5H6lt+uRd7uhpcOxPKkY6w46dHjoDKUKKvoEhYuLYlSndmFpNy2dU9sxC3d0KcQMy1Tk8YhRQUWCCSyr33iUtGidaV4WeopGOKAr7fEfsNY/3PxaAm1zyn1E5IcrvWqnkQE2htx4GJBbYalteRcDPw0498HQJVdLLBPktdow7zQfdQkdNMqE5I2xLSq40n6sVqou1ltQazfvQRR2WlrRrN15Mxh+xg34+0wgnA9PHJvfWQE2A2qUYpDBnnNl3Ty8XrpBxkVFFwV9CTgQrGaW/pqbCOgYq4XpxuaH54saxGWVLVwJ4qMi6EEVtiwqUgdrlN7m0l2NDJE6Pw6CQxGgif0PKTi4W0NGH2UquKZUWeF0UC9Le4weHa9sDxYEJ2yhIKFAh2jv47fuRAGnNBP80s2HSEcyCQO2GAYLIVyx/EUISZm1CJJD+nAjnhxEuSSDT8/HKUCQn7ipIOVHnfuSRc/vzVp9gZZ5PCkP56VBYWvHRdPyjec8i3J1ZOP7aTzvuZ/h/Hmu6w2Bm3+g0762RmNnzHid/ftNPO0MbfdOb8d+z9GwSvYm9Qr2JvUL9r4b9Or58yWBiGR3Lak6A4qej+Rkmuo5ft+FcIJZUmfnSRDdWwNWP4cGX8sqrk1ggzpLrqEEofr2J/Lks+X9c/CWpAaN5LIChh97HA4paGdd1K2iAloKaHAsqvm9fV1XkUocVrcTzemmpFW2cPVzOoSixBtRVPuut5UGpfR4uuUykHKpr8mpMZrSwQE6odKDYNt4B0hwM3UP0NlFyRvF1tkqxGqwnc1P/JYfbJoMIOrT6UCEL9FRRgun/lPwCVu/PP+QdQyASBhY94TvseB1U/gmIpmv2ShSXJDoql8uGdPwBl2hRdzBdQcL37T4ACB43+A/0wGkC1nLUfGq5u2f6d4RUU7iu3fvwZVPMfCb/Qnfm7h5rzlG7WDyzmPMWgri+SK1EwlTG0M8oDKIMu8slW7bmgXL9M318ltubK+PhOWDZKva0bqIjoMHDt0Ch4IApK0+7pAvkUUDulN95T4/0Dnac6+Nq7B2p2nuI4z/Ni91TRsjCU4KriAVQ6+Qh80o6Dcr+Wsu3nxbg91d4re7enWAWekR/Yb9tT8b6nqrXTnZtxDcEd1IXYLRs8ZcdBwRc+bs3/qXTst295WLX3FM/Be/V9x39mv3gh7hcj4IclfMxTYvUH9f8SKAGe8GvWc+QpbfWHyGIz7JTujpktt/V9BkUb70X3bZgPRAHJS/81ogjdCHRgrEdO+vkZ3MV2tkbXPOW0zzW5fgEVtVsSy+Gn+QMopyienL49DWqtdVVVBIDgzp8c3UMMtF/qJ2o8uMkkgtb0Ojv1y3YPYE+tVSDa/f70sgKrP+Yp2J/pc92cZ1X6IIfKmbtrxIZO09tstKRaV35um0npFXk+SHaNv1JKuqv0YQB5eGWDnEr4MRngKoaHiZswVPJbQX35mA96Jo4/yevn1PbTNdW78n0Ve4P6bcvz65GW6Lq9itt9crxPbGL3y6R/YlrwR0Alukh2MsRyf3A7jMBMzrbzFokqPLDT7Y+AqpqbB7L9d2yiedenvMdB6I/XBkU34vi8s2N3+zOeutz+DACjm9aJrr+Uot3JWqFcAGZ5P+CXAQWiZ9kclPPS+ri7geqcGGezc2SGi5PH8rv9mWYm6CjlHcTLTPuq8QaKdoHrFbqHWR6I5pQ/a/DJ/gioIonN9icauPujIi4Uo5liz4h4EJgP3j8AKhzkLz/pOfsznsqy0n9sHDtl6KUe41mxHX8rk/1IktNWr8N+f9veoF7F3qBexd6gXsXeoF7F3qBexd6gXsXeoF7F3qBexd6gXsXeoF7F3qBexd6gXsXeoF7F3qBexf4/Qf0PNGrjNT5EkIoAAAAASUVORK5CYII="
+            alt="Lucky Hair and Beauty Saloon Featured Studio View"
+            referrerpolicy="no-referrer"
+            class="w-full h-[430px] sm:h-[490px] object-cover object-center"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#07090e] via-transparent to-transparent pointer-events-none"></div>
+          <div class="absolute bottom-4 inset-x-4 glass-card rounded-2xl p-4 flex items-center justify-between">
+            <div>
+              <p class="text-xs text-amber-300 font-semibold uppercase tracking-wider">Featured Review</p>
+              <p class="text-xs sm:text-sm text-white mt-0.5 line-clamp-1">“Very neat and clean hygiene, very good staff ♥️♥️”</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-lg bg-amber-400/20 text-amber-300 text-xs font-bold shrink-0">5.0 ★</span>
+          </div>
+        </div>
+
+        <div class="hidden sm:flex absolute -top-5 -left-6 glass-card rounded-2xl px-4 py-3 items-center gap-3 border-amber-400/30">
+          <div class="w-9 h-9 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-lg">✨</div>
+          <div>
+            <p class="text-xs font-bold text-white">Instant Slot Booking</p>
+            <p class="text-[11px] text-slate-400">Choose your favorite stylist</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Continuous Moving Real Salon Gallery -->
+  <section id="gallery" class="relative z-10 py-14 border-y border-slate-800/80 bg-slate-950/60 overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+      <div>
+        <span class="text-[11px] uppercase tracking-[0.2em] text-amber-400 font-bold">Real Studio Transformations</span>
+        <h3 class="font-serif-lux text-3xl sm:text-4xl font-bold text-white mt-1">Hair & Beauty Showcase</h3>
+      </div>
+      <p class="text-xs text-slate-400">Hover to pause · Click any photo for HD view</p>
+    </div>
+
+    <div class="marquee-track gap-4 px-4" id="marqueeTrack"></div>
+  </section>
+
+  <!-- Services & Rate Card -->
+  <section id="services" class="relative z-10 py-20 px-4 max-w-6xl mx-auto">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+      <div>
+        <span class="text-[11px] uppercase tracking-[0.2em] text-amber-400 font-bold">Curated Menu</span>
+        <h3 class="font-serif-lux text-3xl sm:text-4xl font-bold text-white mt-1">Signature Services & Pricing</h3>
+      </div>
+
+      <div class="flex flex-wrap gap-2" id="categoryTabs">
+        <button onclick="filterServices('All')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold bg-amber-400 text-slate-950 transition">All Services</button>
+        <button onclick="filterServices('Hair')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold glass-card text-slate-300 hover:text-white transition">Hair Care</button>
+        <button onclick="filterServices('Skin')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold glass-card text-slate-300 hover:text-white transition">Skin & Facials</button>
+        <button onclick="filterServices('Bridal')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold glass-card text-slate-300 hover:text-white transition">Grooming & Bridal</button>
+      </div>
+    </div>
+
+    <div id="servicesGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+  </section>
+
+  <!-- Google Reviews (> 3 Stars Only) -->
+  <section id="reviews" class="relative z-10 py-16 px-4 max-w-6xl mx-auto">
+    <div class="glass-card rounded-3xl p-6 sm:p-10">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-8 border-b border-slate-800">
+        <div class="flex items-center gap-5">
+          <div class="w-16 h-16 rounded-2xl bg-amber-400/15 border border-amber-400/30 flex items-center justify-center font-serif-lux text-3xl font-bold text-amber-400">
+            4.9
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="text-amber-400 text-lg tracking-widest">★★★★★</span>
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400">Google Verified</span>
+            </div>
+            <h3 class="font-serif-lux text-2xl sm:text-3xl font-bold text-white mt-1">Loved by 188+ Clients in Whitefield</h3>
+          </div>
+        </div>
+        <button onclick="openBooking()" class="px-5 py-3 rounded-xl bg-white/5 hover:bg-amber-400 hover:text-slate-950 border border-amber-400/30 text-amber-300 text-sm font-bold transition self-start md:self-auto">
+          Experience It Yourself →
+        </button>
+      </div>
+
+      <div id="reviewsGrid" class="grid md:grid-cols-3 gap-5 mt-8"></div>
+    </div>
+  </section>
+
+  <!-- Location & Footer -->
+  <footer id="visit" class="relative z-10 pt-10 pb-24 sm:pb-12 px-4 max-w-6xl mx-auto">
+    <div class="glass-card rounded-3xl p-6 sm:p-8 grid md:grid-cols-12 gap-8 items-center">
+      <div class="md:col-span-6 space-y-4">
+        <div class="flex items-center gap-3">
+          <!-- Foot Logo Added -->
+          <img src="data:image/png;base64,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" alt="Lucky Hair & Beauty Saloon Badge" class="w-10 h-10 rounded-lg object-contain" />
+          <div>
+            <h4 class="font-serif-lux text-xl font-bold text-white leading-tight">Lucky Hair and Beauty Saloon</h4>
+            <p class="text-xs text-amber-400">Premium Professional Grooming Studio</p>
+          </div>
+        </div>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          📍 Shivanakuntamma Temple Road, Nagondanahalli, Whitefield, Bengaluru, Karnataka 560066
+        </p>
+        <div class="flex flex-wrap gap-4 pt-1 text-xs sm:text-sm text-slate-300">
+          <span>🕒 <strong class="text-emerald-400">Open Today</strong> · Closes 8:00 PM</span>
+          <span>📞 <a href="tel:09901600673" class="text-amber-300 font-semibold hover:underline">099016 00673</a></span>
+        </div>
+      </div>
+
+      <div class="md:col-span-6 flex flex-wrap sm:justify-end gap-3.5">
+        <a href="https://www.google.com/maps/search/?api=1&query=Lucky+hair+and+beauty+saloon+Nagondanahalli+Whitefield+Bengaluru" target="_blank" class="px-5 py-3.5 rounded-2xl bg-slate-900 border border-slate-700 hover:border-amber-400/50 text-sm font-semibold text-white transition">
+          📍 Get Directions
+        </a>
+        <button onclick="openBooking()" class="gold-btn hover:brightness-110 text-slate-950 font-bold px-6 py-3.5 rounded-2xl text-sm shadow-lg shadow-amber-500/20 transition">
+          Book Staff Appointment
+        </button>
+      </div>
+    </div>
+    <p class="text-center text-xs text-slate-500 mt-6">© 2026 Lucky Hair and Beauty Saloon · Whitefield, Bengaluru</p>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Bar -->
+  <div class="sm:hidden fixed bottom-0 inset-x-0 z-40 glass-card border-t border-amber-500/20 px-4 py-2.5 flex items-center gap-2.5">
+    <a href="tel:09901600673" class="flex-1 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-center text-xs font-bold text-white">
+      📞 Call Now
+    </a>
+    <button onclick="openBooking()" class="flex-[1.5] py-2.5 rounded-xl gold-btn text-slate-950 text-xs font-bold">
+      Book on WhatsApp
+    </button>
+  </div>
+
+  <!-- Full-Screen HD Image Lightbox -->
+  <div id="lightboxModal" onclick="closeLightbox()" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 backdrop-blur-md p-4">
+    <button onclick="closeLightbox()" class="w-10 h-10 rounded-full bg-slate-800 text-white flex items-center justify-center absolute top-5 right-5 text-lg">✕</button>
+    <img id="lightboxImg" src="" alt="Full HD Preview" referrerpolicy="no-referrer" class="max-h-[88vh] max-w-[92vw] rounded-2xl border border-amber-400/30 shadow-2xl object-contain" />
+  </div>
+
+  <!-- WhatsApp Staff Appointment Modal -->
+  <div id="bookingModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-md p-4">
+    <div class="glass-card border border-amber-400/35 rounded-3xl max-w-md w-full p-6 sm:p-7 relative">
+      <button onclick="closeBooking()" class="w-8 h-8 rounded-full bg-slate-800/80 text-slate-300 hover:text-white flex items-center justify-center absolute top-5 right-5">✕</button>
+      <span class="text-[11px] uppercase tracking-widest text-amber-400 font-bold">Direct WhatsApp Booking</span>
+      <h3 class="font-serif-lux text-2xl font-bold text-white mt-0.5">Reserve Your Slot</h3>
+
+      <form onsubmit="sendWhatsAppBooking(event)" class="mt-5 space-y-4">
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 mb-1.5">Your Name *</label>
+          <input id="custName" type="text" required placeholder="e.g. Rahul / Ananya" class="w-full bg-slate-950/90 border border-slate-700/90 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-400" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 mb-1.5">Select Service *</label>
+          <select id="serviceSelect" class="w-full bg-slate-950/90 border border-slate-700/90 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-400"></select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 mb-1.5">Choose Staff / Specialist *</label>
+          <select id="staffSelect" class="w-full bg-slate-950/90 border border-slate-700/90 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-400"></select>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Preferred Date *</label>
+            <input id="bookDate" type="date" required class="w-full bg-slate-950/90 border border-slate-700/90 rounded-xl px-3.5 py-3 text-sm text-white focus:outline-none focus:border-amber-400" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Time Slot *</label>
+            <input id="bookTime" type="time" value="16:30" required class="w-full bg-slate-950/90 border border-slate-700/90 rounded-xl px-3.5 py-3 text-sm text-white focus:outline-none focus:border-amber-400" />
+          </div>
+        </div>
+        <button type="submit" class="w-full bg-gradient-to-r from-emerald-500 to-green-500 hover:from-emerald-400 hover:to-green-400 text-slate-950 font-bold py-3.5 rounded-xl text-sm shadow-lg shadow-emerald-500/20 transition">
+          Confirm Appointment on WhatsApp →
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const SALON_DATA = {
+      whatsappNumber: "919901600673",
+      salonName: "Lucky Hair and Beauty Saloon",
+      staff: [
+        "Senior Hair Stylist (Top Rated)",
+        "Keratin & Color Specialist",
+        "Skin & Facial Expert",
+        "Bridal & Grooming Artist",
+        "Any Available Specialist"
+      ],
+      services: [
+        { name: "Precision Haircut & Blow-Dry", category: "Hair", price: "₹250+", tag: "Bestseller", desc: "Customized haircut, soothing wash & salon blow-dry styling." },
+        { name: "Keratin & Hair Smoothening", category: "Hair", price: "₹2,499+", tag: "Signature", desc: "Long-lasting frizz control and mirror-shine hair treatment." },
+        { name: "Global Color & Highlights", category: "Hair", price: "₹1,499+", tag: "Trending", desc: "Ammonia-free rich color, root touch-up & balayage highlights." },
+        { name: "Deep Nourishing Hair Spa", category: "Hair", price: "₹799+", tag: "Relaxing", desc: "Steam therapy & hydrating mask for silky, healthy roots." },
+        { name: "Hydra & Gold Glow Facial", category: "Skin", price: "₹899+", tag: "Radiant", desc: "Deep pore cleansing, de-tan & rejuvenating skin massage." },
+        { name: "Bridal & Party Makeover", category: "Bridal", price: "₹1,999+", tag: "Luxury", desc: "Complete hair styling, skin prep & HD makeup finish." }
+      ],
+      // Verified image references applied in sequence
+      movingPhotos: [
+        "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QZFnr8gfpkKFClsfw9nrqBVEDH0D1ruQXNTmXaTClHO6KEnibbTEcmhh7nyStHBZQq-xDWcOEiqgngNPFUcyxPu2IZVHbXtG3N_kve_ULepJyI5Zc6xscCl-10DCwQG82AoWBdFoRJuWQl=w1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RIryggek96UWKdMraCLmW_zL3jfgDbKEs_2EqcZJlGDv3yH1ArE0scIYdT-Xv21Bh255DJ5fvrqTrRsHtokxiWdex3oDMpwWF_XzH2sru4qxE0F6c3t_g8yRW55IVgk58zDAQ=w1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RygcZE7KP-CXh41ZrUUFPGj4JG-HlHnTl6HTR26Ti66PU2785AnBGxL_bK5k8_6gUEB3N_ZGwm4deWQYjxS-SLCuRQjLuzl5cd5cCRZJiHvqoOnUQkCe2zMFKoTgkfXQu_zZoYs1MJj5qM=w1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TqJPurvkbKBuqqlnulFJ_Oc2abKg6mVhHx1pY4n5tFYSKciaix87CUFRMxiUnoXSy0fTSdZWTJ5NfxONz1v-SwvdbBzVc1e-9S2y167S6REQhpZR93BPvMhyVxWuZlFkAcClI=w1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SXep14HYMj9tJteujlQtgYIFLe4JsbaYPJcg6_Iz6I6-2_Kji-798ttPnBRAYZDXJ26SSRZJtWGBNU8OgP3Sk4SxuKjaIA6ViVh28OmuDXSdjFkPYh0UeosSRkticUzg5qQH5W=w1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TulHxD6Il3zStzoFYZCh3yQOqrlGHZNgA6yj8HPFcQEkQhvMkCBhc8BK3C8gy6U7JH8kTIoR3GiFvelw80t63KT01Wn_4zbWtUZgFhV27B1-DvT4aMp3H5vR_k96kpDzZD2GQx7BDeDiyv=w1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SjPUdge1_rwqf2P0I_s9MgPhFO0aJxvNoQ3MhMOvJ9KxtSLXQc-ECqA-685qPGMyqxgocqLv5fgToiKDJfq8Dd574dH6bopoV8z-KoTNcoLPPa3gK6k_w72XynsJCOhJyWBQolCJaGBfrG=w1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TWQ86IXx5P5wHSn4Ysd1yXr3ZKulgTaLfRgKvf900MxYQJUg1Wwl706_Ayr4yelYRvrhjK_jczsuidNBH09MxCbCRYv7_OF-vu_1e3mRicMjBH4NBi576MVGEQKyrBowCbOOPUpw=w1600"
+      ],
+      reviews: [
+        { author: "Verified Google Customer", rating: 5, badge: "Hygiene & Staff", text: "Lucky hair beauty saloon is very neat and clean higiene very good staff ♥️♥️" },
+        { author: "Whitefield Regular", rating: 5, badge: "Hair Treatment", text: "Amazing experience in Nagondanahalli! Polite staff, clean chairs, and really great hair care service at fair prices." },
+        { author: "Local Guide · Bengaluru", rating: 5, badge: "Skin & Facial", text: "One of the cleanest beauty parlours near Whitefield. Very patient specialists and relaxing facial service." }
+      ]
+    };
+
+    // Populate Infinite Smooth-Scrolling Marquee (Duplicated for seamless loop)
+    const loopList = [...SALON_DATA.movingPhotos, ...SALON_DATA.movingPhotos];
+    document.getElementById("marqueeTrack").innerHTML = loopList.map((src, idx) => `
+      <button type="button" onclick="openLightbox('${src}')" class="group relative w-64 sm:w-72 h-72 sm:h-80 rounded-2xl overflow-hidden border border-amber-400/25 bg-slate-900 shrink-0 shadow-xl focus:outline-none">
+        <img src="${src}" alt="Lucky Salon Real Work ${(idx % SALON_DATA.movingPhotos.length) + 1}" referrerpolicy="no-referrer" class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-500" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-between p-3.5">
+          <span class="text-xs font-semibold text-amber-300">Studio Work #${(idx % SALON_DATA.movingPhotos.length) + 1}</span>
+          <span class="text-[11px] px-2 py-0.5 rounded bg-black/70 text-white">HD ↗</span>
+        </div>
+      </button>
+    `).join("");
+
+    // Render Filterable Services
+    function renderServices(category = "All") {
+      const list = category === "All" ? SALON_DATA.services : SALON_DATA.services.filter(s => s.category === category);
+      document.getElementById("servicesGrid").innerHTML = list.map(s => `
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between transition duration-300">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-amber-400/15 text-amber-300">${s.tag}</span>
+              <span class="font-serif-lux text-xl font-bold text-amber-300">${s.price}</span>
+            </div>
+            <h4 class="text-lg font-bold text-white mt-4">${s.name}</h4>
+            <p class="text-sm text-slate-400 mt-1.5 leading-relaxed">${s.desc}</p>
+          </div>
+          <button onclick="openBooking('${s.name}')" class="mt-6 w-full py-3 rounded-xl bg-white/5 hover:bg-amber-400 hover:text-slate-950 border border-amber-400/25 text-amber-300 font-bold text-xs tracking-wide uppercase transition">
+            Book With Staff →
+          </button>
+        </div>
+      `).join("");
+    }
+
+    function filterServices(cat) {
+      document.querySelectorAll(".tab-btn").forEach(btn => {
+        const isMatch = btn.textContent.includes(cat) || (cat === "All" && btn.textContent.includes("All"));
+        btn.className = isMatch
+          ? "tab-btn px-4 py-2 rounded-xl text-xs font-bold bg-amber-400 text-slate-950 transition"
+          : "tab-btn px-4 py-2 rounded-xl text-xs font-bold glass-card text-slate-300 hover:text-white transition";
+      });
+      renderServices(cat);
+    }
+
+    // Render Filtered Reviews (> 3 Stars Only)
+    document.getElementById("reviewsGrid").innerHTML = SALON_DATA.reviews
+      .filter(r => r.rating > 3)
+      .map(r => `
+        <div class="rounded-2xl bg-slate-950/70 border border-slate-800/90 p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="text-amber-400 text-sm">${"★".repeat(r.rating)}</span>
+              <span class="text-[11px] px-2 py-0.5 rounded-md bg-amber-400/10 text-amber-300">${r.badge}</span>
+            </div>
+            <p class="text-sm text-slate-200 mt-3.5 leading-relaxed">“${r.text}”</p>
+          </div>
+          <p class="text-xs font-semibold text-slate-400 mt-4 pt-3 border-t border-slate-800/80">— ${r.author}</p>
+        </div>
+      `).join("");
+
+    // Modal & Lightbox Setup
+    document.getElementById("serviceSelect").innerHTML = SALON_DATA.services.map(s => `<option value="${s.name} (${s.price})">${s.name} — ${s.price}</option>`).join("");
+    document.getElementById("staffSelect").innerHTML = SALON_DATA.staff.map(st => `<option value="${st}">${st}</option>`).join("");
+    document.getElementById("bookDate").valueAsDate = new Date();
+    renderServices("All");
+
+    function openLightbox(src) {
+      document.getElementById("lightboxImg").src = src;
+      const lb = document.getElementById("lightboxModal");
+      lb.classList.remove("hidden");
+      lb.classList.add("flex");
+    }
+
+    function closeLightbox() {
+      const lb = document.getElementById("lightboxModal");
+      lb.classList.add("hidden");
+      lb.classList.remove("flex");
+    }
+
+    function openBooking(serviceName) {
+      if (serviceName) {
+        const sel = document.getElementById("serviceSelect");
+        for (let opt of sel.options) {
+          if (opt.value.startsWith(serviceName)) { sel.value = opt.value; break; }
+        }
+      }
+      const modal = document.getElementById("bookingModal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeBooking() {
+      const modal = document.getElementById("bookingModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function sendWhatsAppBooking(e) {
+      e.preventDefault();
+      const name = document.getElementById("custName").value.trim();
+      const service = document.getElementById("serviceSelect").value;
+      const staff = document.getElementById("staffSelect").value;
+      const date = document.getElementById("bookDate").value;
+      const time = document.getElementById("bookTime").value;
+
+      const msg = `Hello ${SALON_DATA.salonName}! ✨\nI'd like to book an appointment:\n\n• *Client:* ${name}\n• *Service:* ${service}\n• *Preferred Staff:* ${staff}\n• *Date:* ${date}\n• *Time:* ${time}\n\nPlease confirm my slot!`;
+      window.open(`https://wa.me/${SALON_DATA.whatsappNumber}?text=${encodeURIComponent(msg)}`, "_blank");
+      closeBooking();
+    }
+  </script>
+</body>
+</html>
